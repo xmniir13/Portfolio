@@ -25,7 +25,7 @@ const caseStudies = [
     type: 'Automation Tool',
     description:
       'Workflow that generates school schedules, class resources, and notifications automatically for administrators.',
-    metrics: 'Reduced planning time 60%',
+    metrics: 'Reduced planning time',
   },
   {
     title: 'Smart Maps',
