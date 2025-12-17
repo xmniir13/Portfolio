@@ -4,14 +4,14 @@ const caseStudies = [
     type: 'Academic Project',
     description:
       'Automated tracking system leveraging machine learning and dashboards to predict stock shortages for hospital equipment.',
-    metrics: '2 years in progress',
+    metrics: 'in progress',
   },
   {
     title: 'Educational Web Platform',
-    type: 'Full-Stack Build',
+    type: 'Academic Project',
     description:
       'React + Laravel platform helping students access courses, assignments, and collaborative tools in real time.',
-    metrics: '500+ student users',
+    metrics: 'student users',
   },
   {
     title: 'Smart Menu Mobile App',
@@ -47,11 +47,7 @@ const contentStreams = [
     description:
       'Three-month remote contract delivering bespoke websites for local clients in Tlemcen.',
   },
-  {
-    title: 'University Research',
-    description:
-      'Coursework on AI, mathematics, and software engineering underpinning every deliverable.',
-  },
+  
 ]
 
 const cardClasses =
